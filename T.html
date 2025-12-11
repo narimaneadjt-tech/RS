@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculateur Rs</title>
+</head>
+
+<body>
+
+<h2>Mon Calculateur Rs</h2>
+
+<div class="container">
+
+    <label>Pression P (psia)</label>
+    <input type="number" id="P" value="100">
+
+    <label>Température T (°F)</label>
+    <input type="number" id="T" value="100">
+
+    <label>API (°API)</label>
+    <input type="number" id="API" value="35">
+
+    <label>yg (densité du gaz)</label>
+    <input type="number" id="yg" value="0.8">
+
+    <button onclick="calculerRs()">Calculer</button>
+
+    <p id="resultat">Rs = </p>
+</div>
+
+<h2>Graphe RS en fonction de la pression</h2>
+
+<!-- CANVAS POUR LE GRAPHE -->
+<canvas id="grapheRs"></canvas>
+
+<!-- IMPORT CHART.JS -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- TON SCRIPT -->
+<script src="rs.js"></script>
+
+</body>
+</html>
